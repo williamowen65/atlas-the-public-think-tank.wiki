@@ -1,6 +1,7 @@
 # Schema for various entities
 
 > NOTE: The Schema is a work in progress with the intention incremental improvements.
+> NOTE: This schema meets the "Definition of done" for this student project.
 
 ## The Users Table Entity
 
