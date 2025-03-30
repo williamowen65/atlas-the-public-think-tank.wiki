@@ -40,4 +40,28 @@
 | Description   | TEXT          |                                    |
 | CreatedAt     | DATETIME      |                                    |
 
+## The PostVotes Table Entity
+
+| Column Name   | Data Type                                 | Constraints                                    |
+|---------------|-------------------------------------------|------------------------------------------------|
+| VoteID        | INT                                       | Primary Key, Auto Increment                    |
+| UserID        | INT                                       | Foreign Key to Users                           |
+| PostID        | INT                                       | Foreign Key to Posts                           |
+| VoteType      | ENUM ('Upvote', 'Downvote')               |                                                |
+| CreatedAt     | DATETIME                                  |                                                |
+
+## The Comments Table Entity
+
+| Column Name   | Data Type     | Constraints                                    |
+|---------------|---------------|------------------------------------------------|
+| CommentID     | INT           | Primary Key, Auto Increment                    |
+| UserID        | INT           | Foreign Key to Users                           |
+| PostID        | INT           | Foreign Key to Posts                           |
+| Content       | TEXT          |                                                |
+| CreatedAt     | DATETIME      |                                                |
+| UpdatedAt     | DATETIME      |                                                |
+
+
+
+
 
