@@ -1,9 +1,3 @@
-Great! Thanks for sharing your current wiki page. It already has a solid foundation. I’ll now **merge** it with the setup and CI/CD documentation we talked about earlier, giving you a cleaner, more contributor-friendly wiki entry.
-
-Here's a suggested combined and organized version (using GitHub Wiki-style Markdown):
-
----
-
 # 🧠 Atlas: The Public Think Tank  
 
 A social media platform connecting solution-driven thinkers with keen problem observers.
