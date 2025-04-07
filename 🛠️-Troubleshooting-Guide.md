@@ -1,5 +1,3 @@
-# 🛠️ Troubleshooting Guide
-
 This page will document any issues encountered during development, deployment, or operation of the project — along with steps to resolve or work around them. 
 
 It's a resource to help diagnose and solve common problems, and to keep track of recurring issues for future reference.
