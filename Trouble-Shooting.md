@@ -6,5 +6,5 @@ It's a resource to help diagnose and solve common problems, and to keep track of
 
 [Follow this template to report your troubles.](https://gist.github.com/williamowen65/93843c8d1b3ad509ac40e6e3b32f1c66#file-issue-report-template-md)
 
-Then [Create a New Issue](https://github.com/williamowen65/atlas-the-public-think-tank/issues/new) and give it the `🛠️ Troubleshooting` label.
+Then [Create a New Issue](https://github.com/williamowen65/atlas-the-public-think-tank/issues/new) and give it the `🛠️ Trouble Shooting` label.
 
