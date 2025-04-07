@@ -129,15 +129,6 @@ To manually deploy updates to the site and synchronize the database schema:
 
 ---
 
-## 🧯 Troubleshooting (Early Notes)  
-
-| Problem | Solution |
-|--------|----------|
-| SQL Server not installed locally | Use in-memory DB or SQLite for local dev |
-| GoDaddy hosting fails | Use Azure App Service or another .NET-friendly host |
-
----
-
 ## 📚 Related Docs  
 
 - [ASP.NET Core Docs](https://learn.microsoft.com/en-us/aspnet/core/)
