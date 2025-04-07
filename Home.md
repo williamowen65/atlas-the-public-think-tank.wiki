@@ -72,9 +72,11 @@ dotnet run
 
 > Configure your environment variables or use `appsettings.Development.json` as needed.
 
----
 
-## 🔁 CI/CD Pipeline (Deployment Setup)  
+## 🔁 CI/CD Pipeline
+
+> 🛑 **Note:** The CI/CD pipeline **does not deploy** the app.  
+> 🎯 **Production deployment is a manual process** by design.
 
 ### ⚒️ CI/CD Tool  
 - **GitHub Actions** 
