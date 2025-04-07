@@ -85,7 +85,6 @@ dotnet run
 ### 🚚 What It Does  
 - Restores and builds the .NET app  
 - Runs tests (if available)  
-- Publishes to **Microsoft Azure App Service (Linux)** if the target branch is main
 
 ### 🔐 Secrets & Tokens  
 Stored in **GitHub Repository Secrets**, such as:
