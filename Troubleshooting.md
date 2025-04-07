@@ -1,7 +1,3 @@
-Got it! Here's an updated version of the **Troubleshooting Guide** page that matches your new requirements. I've added a section for a "template" to document issues clearly.
-
----
-
 # 🛠️ Troubleshooting Guide
 
 This page will document any issues encountered during development, deployment, or operation of the project — along with steps to resolve or work around them. 
