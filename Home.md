@@ -42,27 +42,26 @@ _As a {stakeholder/role}, I want to {perform some action} so that I {receive a b
 ## ⚙️ Tech Stack & Requirements  
 
 - **Framework**: ASP.NET Core MVC  
-- **Target**: .NET `<Version>` (replace with actual version)  
+- **Target**: .NET 9 
 - **Database**:  
   - **Production**: SQL Server on Microsoft Azure  
-  - **Local Dev**: SQL Server **not required** (use in-memory or SQLite)  
+  - **Local Dev**: SQL Server LocalDB **required**  
 - **Cross-platform**: Runs on Windows, macOS, and Linux  
 - **Host**: Microsoft Azure (Linux)  
-  - Note: Hosts like **GoDaddy** require expensive dedicated servers for .NET  
 
 ---
 
 ## 🛠️ Local Development Setup  
 
 ### 🔗 Prerequisites  
-- [.NET SDK](https://dotnet.microsoft.com/download)  
+- [.NET SDK 9+](https://dotnet.microsoft.com/download)  
 - Git  
-- (Optional) SQL Server LocalDB or SQLite  
+- SQL Server LocalDB
 
 ### 🧪 Setup Steps  
 ```bash
-git clone https://github.com/<your-org>/atlas-thinktank.git
-cd atlas-thinktank
+git clone https://github.com/williamowen65/atlas-the-public-think-tank.git
+cd atlas-the-public-think-tank
 dotnet restore
 ```
 
@@ -78,27 +77,48 @@ dotnet run
 ## 🔁 CI/CD Pipeline (Deployment Setup)  
 
 ### ⚒️ CI/CD Tool  
-- **GitHub Actions** (default setup unless otherwise noted)  
+- **GitHub Actions** 
 
 ### 🔁 What Triggers CI/CD  
-- Push to `main`  
-- Pull Request to `main`  
-- Manual tag/releases  
+- A push to any branch
 
 ### 🚚 What It Does  
 - Restores and builds the .NET app  
 - Runs tests (if available)  
-- Publishes to **Microsoft Azure App Service (Linux)**  
+- Publishes to **Microsoft Azure App Service (Linux)** if the target branch is main
 
 ### 🔐 Secrets & Tokens  
 Stored in **GitHub Repository Secrets**, such as:
 - `AZURE_WEBAPP_PUBLISH_PROFILE`
 - `DOTNET_ENVIRONMENT`
 
-### 📝 Manual Steps  
-- Ensure Azure App Service has correct deployment profile  
-- Connect Azure App Service to your GitHub repository  
-- Use VS or CLI to publish initial version (or configure GitHub Action)  
+---
+
+### 📝 Manual Deployment Steps
+
+> ⚠️ **Note:** These steps can **only** be performed from **approved IP addresses**.
+
+To manually deploy updates to the site and synchronize the database schema:
+
+---
+
+#### 🚀 Deploy the Website
+
+1. Ensure the Azure App Service has the correct **deployment profile**.
+2. Connect the Azure App Service to your **GitHub repository**.
+3. Use **Visual Studio** or the **.NET CLI** to publish the latest version of the app.
+
+---
+
+#### 🛠️ Update the Database
+
+1. Connect directly to the **production database** using **SQL Server Management Studio (SSMS)**.
+2. In the NuGet Package Manager Console, run:
+   ```powershell
+   Script-Migration -Idempotent
+   ```
+3. Run the generated script against the **production database** to apply the schema changes.
+
 
 ---
 
