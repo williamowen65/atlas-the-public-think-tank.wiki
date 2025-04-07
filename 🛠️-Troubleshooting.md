@@ -1,4 +1,4 @@
-# 🛠️ Trouble Shooting Guide
+# 🛠️ Troubleshooting Guide
 
 This page will document any issues encountered during development, deployment, or operation of the project — along with steps to resolve or work around them. 
 
