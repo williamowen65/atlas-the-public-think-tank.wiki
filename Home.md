@@ -122,6 +122,3 @@ Stored in **GitHub Repository Secrets**, such as:
 - [ASP.NET Core Docs](https://learn.microsoft.com/en-us/aspnet/core/)
 - [GitHub Actions Docs](https://docs.github.com/en/actions)
 
----
-
-Let me know if you'd like this exported to a `.md` file or directly formatted into multiple wiki pages (e.g., `Setup`, `Vision`, `CI/CD`). You could even automate splitting this into multiple pages with a simple script or with my help!
