@@ -65,6 +65,10 @@ cd atlas-the-public-think-tank
 dotnet restore
 ```
 
+### Run the Migrations against your local SQL DB
+
+> Use `Update-Database` in the Package Manager Console
+
 ### 🔧 Running the App  
 ```bash
 dotnet run
