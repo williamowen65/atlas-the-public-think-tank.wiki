@@ -28,7 +28,7 @@ Here you'll find all documentation for contributors, maintainers, and curious re
 
 ### 4. Features
 - [040_Feature_Overview](040_Feature_Overview)
-- [041_Feature_X](041_Feature_X)
+- [041_Issue_Feature](041_Issue_Feature)
 - [042_API_Endpoints](042_API_Endpoints)
 - [043_UI_Components](043_UI_Components)
 
