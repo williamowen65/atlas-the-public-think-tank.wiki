@@ -139,3 +139,23 @@ To manually deploy updates to the site and synchronize the database schema:
 - [ASP.NET Core Docs](https://learn.microsoft.com/en-us/aspnet/core/)
 - [GitHub Actions Docs](https://docs.github.com/en/actions)
 
+
+
+## Features  
+
+Atlas boasts a wide range of features to enhance user experience and facilitate collaboration. Here’s a comprehensive list of the planned features.  
+
+### Core Features  
+
+- [x] **User Authentication**: Secure login and registration system.  
+- [x] **Profile Management**: Users can create and manage their profiles, showcasing their skills and interests.  
+- [x] **Discussion Issues**: Dedicated spaces for users to engage in discussions on various topics.  
+- [x] **Idea Sharing**: Users can post ideas, articles, and projects for feedback and collaboration.  
+- [x] **Search Functionality**: Advanced search to find users, ideas, and projects based on keywords and tags.  
+- [x] **Feedback System**: Users can provide feedback on ideas and projects, fostering a culture of constructive criticism.  
+- [x] **Regular Updates and Maintenance**: Commitment to regular updates and maintenance to ensure the platform remains secure, up-to-date, and aligned with user needs and technological advancements.  
+- [x] **Admin Dashboard**: Tools for administrators to manage users, content, and platform settings.  
+- [x] **Community Guidelines and Code of Conduct**: Clear guidelines to ensure a respectful and inclusive community, with mechanisms for reporting and addressing violations.  
+- [x] **Responsive Design**: Optimized for both desktop and mobile devices to ensure accessibility on the go.  
+
+---

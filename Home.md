@@ -1,6 +1,6 @@
 # Project Wiki
 
-Welcome to the Wiki for **Project X**.  
+Welcome to the Wiki for **Atlas The Public Think Tank**.  
 Here you'll find all documentation for contributors, maintainers, and curious readers.
 
 ---
