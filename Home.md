@@ -1,12 +1,13 @@
 # 🧠 Atlas: The Public Think Tank  
 
-A social media platform connecting solution-driven thinkers with keen problem observers.
+A social media platform for identifying and evaluating solutions to complex issues through a layered problem solving approach and community driven impact assessments.
 
 ---
 
 ## 🚀 Project Vision  
 
-A website where users can:
+C:
+
 - Share **solutions to problems** or **highlight issues** needing solutions  
 - Vote on content to determine its importance  
 
@@ -34,8 +35,8 @@ _As a {stakeholder/role}, I want to {perform some action} so that I {receive a b
 
 ## 🧩 Additional Features  
 
-- **Content Sorting** options for better discoverability  
-- (Planned) **Use Case Diagram** to illustrate system interactions  
+- **Content Sorting/filtering** options for better discoverability  
+- **Use Case Diagram** to illustrate system interactions  
 
 ---
 
@@ -53,12 +54,14 @@ _As a {stakeholder/role}, I want to {perform some action} so that I {receive a b
 
 ## 🛠️ Local Development Setup  
 
-### 🔗 Prerequisites  
+### 🔗 Prerequisites for local development
+
 - [.NET SDK 9+](https://dotnet.microsoft.com/download)  
 - Git  
 - SQL Server LocalDB
 
-### 🧪 Setup Steps  
+### 🧪 Local Development Setup Steps  
+
 ```bash
 git clone https://github.com/williamowen65/atlas-the-public-think-tank.git
 cd atlas-the-public-think-tank
@@ -67,15 +70,13 @@ dotnet restore
 
 ### Run the Migrations against your local SQL DB
 
-> Use `Update-Database` in the Package Manager Console
+> Use `Update-Database` in the Package Manager Console  
+> With the current setup, this will seed the data base with testing data
 
 ### 🔧 Running the App  
 ```bash
 dotnet run
 ```
-
-> Configure your environment variables or use `appsettings.Development.json` as needed.
-
 
 ## 🔁 CI/CD Pipeline
 
