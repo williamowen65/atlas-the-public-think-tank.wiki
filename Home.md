@@ -8,10 +8,10 @@ Here you'll find all documentation for contributors, maintainers, and curious re
 ## 📚 Table of Contents
 
 ### 1. Overview & Onboarding
-- [Overview](010. Overview)
-- [Getting_Started](011. Getting Started)
-- [Project_Goals_Vision](012. Project Goals and Vision)
-- [Roadmap](013. Roadmap)
+- [Overview](010.-Overview)
+- [Getting Started](011.-Getting-Started)
+- [Project Goals Vision](012.-Project-Goals-and-Vision)
+- [Roadmap](013.-Roadmap)
 
 ### 2. Architecture & Design
 - [Architecture System](020. Architecture System)
