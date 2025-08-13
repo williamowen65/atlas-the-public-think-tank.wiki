@@ -14,8 +14,8 @@ Here you'll find all documentation for contributors, maintainers, and curious re
 - [Roadmap](013.-Roadmap)
 
 ### 2. Architecture & Design
-- [Architecture System](020. Architecture System)
-- [Architecture DataFlow](021. Architecture Dataflow)
-- [Tech Stack](022. Tech Stack)
-- [Design Decisions](023. Design Decisions)
+- [Architecture System](020.-Architecture-System)
+- [Architecture DataFlow](021.-Architecture-Dataflow)
+- [Tech Stack](022.-Tech-Stack)
+- [Design Decisions](023.-Design-Decisions)
 
