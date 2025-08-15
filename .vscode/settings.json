@@ -3,6 +3,7 @@
         "Blazor"
     ],
     "spellchecker.ignoreWordsList": [
-        "Middleware"
+        "Middleware",
+        "contentIDs"
     ]
 }
