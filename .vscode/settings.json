@@ -4,6 +4,10 @@
     ],
     "spellchecker.ignoreWordsList": [
         "Middleware",
-        "contentIDs"
+        "contentIDs",
+        "creatives",
+        "actionability",
+        "WCAG",
+        "memes"
     ]
 }
