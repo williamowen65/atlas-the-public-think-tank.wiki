@@ -8,14 +8,14 @@ Here you'll find all documentation for contributors, maintainers, and curious re
 ## 📚 Table of Contents
 
 ### 1. Overview & Onboarding
-- [Overview](010.-Overview)
-- [Getting Started](011.-Getting-Started)
-- [Project Goals Vision](012.-Project-Goals-and-Vision)
-- [Roadmap](013.-Roadmap)
+- [Overview](1.0.-Overview)
+- [Getting Started](1.1.-Getting-Started)
+- [Project Goals Vision](1.2.-Project-Goals-and-Vision)
+- [Roadmap](1.3.-Roadmap)
 
 ### 2. Architecture & Design
-- [Architecture System](020.-Architecture-System)
-- [Architecture DataFlow](021.-Architecture-Dataflow)
-- [Tech Stack](022.-Tech-Stack)
-- [Design Decisions](023.-Design-Decisions)
+- [Architecture System](2.0.-Architecture-System)
+- [Architecture DataFlow](2.1.-Architecture-Dataflow)
+- [Tech Stack](2.2.-Tech-Stack)
+- [Design Decisions](2.3.-Design-Decisions)
 
