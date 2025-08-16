@@ -19,3 +19,7 @@ Here you'll find all documentation for contributors, maintainers, and curious re
 - [Tech Stack](2.2.%20Tech%20Stack)
 - [Design Decisions](2.3.%20Design%20Decisions)
 
+### 3. Miscellaneous
+- [Performance and Monitoring](3.0.%20Performance%20and%20Monitoring)
+- [Other](3.1.%20Other)
+
