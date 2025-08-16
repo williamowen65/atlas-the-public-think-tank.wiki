@@ -21,4 +21,4 @@ Here you'll find all documentation for contributors, maintainers, and curious re
 ### 3. Miscellaneous
 - [Performance and Monitoring](3.0.%20Performance%20and%20Monitoring)
 - [Other](3.1.%20Other)
-
+- [Appsettings and Environment Variables](3.2.%20Appsettings%20and%20Environment%20Variables)
