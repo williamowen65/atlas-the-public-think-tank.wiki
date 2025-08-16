@@ -9,13 +9,13 @@ Here you'll find all documentation for contributors, maintainers, and curious re
 
 ### 1. Overview & Onboarding
 - [Overview](1.0.%20Overview)
-- [Getting Started](1.1.-Getting-Started)
-- [Project Goals Vision](1.2.-Project-Goals-and-Vision)
-- [Roadmap](1.3.-Roadmap)
+- [Getting Started](1.1.%20Getting%20Started)
+- [Project Goals Vision](1.2.%20Project%20Goals%20and%20Vision)
+- [Roadmap](1.3.%20Roadmap)
 
 ### 2. Architecture & Design
-- [Architecture System](2.0.-Architecture-System)
-- [Architecture DataFlow](2.1.-Architecture-Dataflow)
-- [Tech Stack](2.2.-Tech-Stack)
-- [Design Decisions](2.3.-Design-Decisions)
+- [Architecture System](2.0.%20Architecture%20System)
+- [Architecture DataFlow](2.1%20Architecture%20Dataflow)
+- [Tech Stack](2.2.%20Tech%20Stack)
+- [Design Decisions](2.3.%20Design%20Decisions)
 
