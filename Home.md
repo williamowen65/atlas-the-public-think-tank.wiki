@@ -8,7 +8,7 @@ Here you'll find all documentation for contributors, maintainers, and curious re
 ## 📚 Table of Contents
 
 ### 1. Overview & Onboarding
-- [Overview](1.0.-Overview)
+- [Overview](1.0.%20Overview.md)
 - [Getting Started](1.1.-Getting-Started)
 - [Project Goals Vision](1.2.-Project-Goals-and-Vision)
 - [Roadmap](1.3.-Roadmap)
