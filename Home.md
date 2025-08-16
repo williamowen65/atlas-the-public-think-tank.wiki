@@ -16,7 +16,6 @@ Here you'll find all documentation for contributors, maintainers, and curious re
 ### 2. Architecture & Design
 - [Architecture System](2.0.%20Architecture%20System)
 - [Architecture DataFlow](2.1%20Architecture%20Dataflow)
-<!-- - [Tech Stack](2.2.%20Tech%20Stack) -->
 - [Design Decisions](2.2.%20Design%20Decisions)
 
 ### 3. Miscellaneous
