@@ -15,9 +15,10 @@ Here you'll find all documentation for contributors, maintainers, and curious re
 
 ### 2. Architecture & Design
 - [Architecture System](2.0.%20Architecture%20System)
-- [Architecture DataFlow](2.1%20Architecture%20Dataflow)
+- [Architecture DataFlow](2.1.%20Architecture%20Dataflow)
 - [Design Decisions](2.2.%20Design%20Decisions)
 - [Testing](2.3.%20Testing)
+- [Deployment](2.4.%20Deployment.md)
 
 ### 3. Miscellaneous
 - [Performance and Monitoring](3.0.%20Performance%20and%20Monitoring)
